@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>proyecto</title>
+</head>
+
+
+<body>
+  <header class="py-10">
+    <div class="max-w-7xl mx-auto px-4">
+      <h1 class="text-center font-bold text-slate-900 text-2xl">To-do List</h1>
+    </div>
+  </header>
+
+  <div>
+    <nav class="flex gap-4 px-4 mb-4 justify-center">
+      <button
+        id="todos-btn"
+        class="px-5 py-2 text-sm font-semibold rounded-full bg-slate-100 text-slate-700 hover:bg-slate-300 cursor-pointer">All</button>
+      <button
+        id="pendientes-btn"
+        class="px-5 py-2 text-sm font-semibold rounded-full bg-amber-100 text-amber-700 hover:bg-amber-200 cursor-pointer">To do</button>
+      <button
+        id="completadas-btn"
+        class="px-5 py-2 text-sm font-semibold rounded-full bg-emerald-100 text-emerald-700 hover:bg-emerald-200 cursor-pointer">Completed</button>
+    </nav>
+
+    <main class="px-8 py-6 max-w-full">
+
+      <div class="bg-rose-200 p-6 rounded-3xl">
+
+        <div class="mb-4 px-2">
+          <h2 class="font-bold text-rose-800 text-xl">Tasks :</h2>
+        </div>
+
+        <form id="TodoForm" class="mb-6">
+          <div class="relative">
+            <input id="InputTask" type="text" placeholder="Add a new task..."
+              class="w-full bg-white/50 border-none rounded-2xl py-3 pl-4 pr-12 placeholder:text-rose-400 text-black outline-none">
+            <button id="AddTaskButton"
+              class="absolute right-2 top-2 bg-rose-400 text-white p-1.5 rounded-xl hover:bg-rose-500 cursor-pointer">
+              <svg xmlns="http://w3.org" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd"
+                  d="M10 3a1 1 0 011 1v5h5a1 1 0 110 2h-5v5a1 1 0 11-2 0v-5H4a1 1 0 110-2h5V4a1 1 0 011-1z"
+                  clip-rule="evenodd"></path>
+              </svg>
+            </button>
+          </div>
+        </form>
+
+        <div id="TasksList" class="space-y-3">
+          <div class="flex items-center gap-3 bg-white/40 p-3 rounded-2xl group">
+            <input type="checkbox" class="task-btn w-5 h-5 rounded-full border-none cursor-pointer accent-rose-500">
+            <span class="flex-1 text-rose-900 font-medium text-sm"></span>
+            <button class="delete-btn text-rose-400 hover:text-rose-700 font-bold px-2 cursor-pointer">X</button>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
